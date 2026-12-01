@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /publications/
-title: publications
+title: Publications
 nav: true
 nav_order: 1
 ---
@@ -22,7 +22,7 @@ nav_order: 1
   Files live in assets/pdf/ and are linked as /assets/pdf/name.pdf
 {% endcomment %}
 
-## conference presentations
+## Conference presentations
 
 <div class="talks" markdown="1">
 
@@ -35,7 +35,7 @@ nav_order: 1
 
 </div>
 
-## talks & notes
+## Talks & notes
 
 <div class="talks" markdown="1">
 

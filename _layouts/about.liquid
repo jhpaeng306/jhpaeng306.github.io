@@ -4,7 +4,8 @@ layout: default
 {% comment %}
   Local override of al_folio_core's about layout (gem version 1.0.15). Identical to the gem's
   version except that (1) the News block comes after Selected papers, at the bottom of the home page,
-  and (2) the profile photo sits right after the title, so it starts beside the subtitle.
+  (2) the profile photo sits right after the title, so it starts beside the subtitle, and
+  (3) the section headings start with a capital letter.
   Keep this in sync if you upgrade.
 {% endcomment %}
 <div class="post">
@@ -48,7 +49,7 @@ layout: default
     <!-- Latest posts -->
     {% if page.latest_posts and page.latest_posts.enabled %}
       <h2>
-        <a href="{{ '/blog/' | relative_url }}" style="color: inherit">latest posts</a>
+        <a href="{{ '/blog/' | relative_url }}" style="color: inherit">Latest posts</a>
       </h2>
       {% include latest_posts.liquid %}
     {% endif %}
@@ -56,7 +57,7 @@ layout: default
     <!-- Selected papers -->
     {% if page.selected_papers %}
       <h2>
-        <a href="{{ '/publications/' | relative_url }}" style="color: inherit">selected publications</a>
+        <a href="{{ '/publications/' | relative_url }}" style="color: inherit">Selected publications</a>
       </h2>
       {% include selected_papers.liquid %}
     {% endif %}
@@ -64,7 +65,7 @@ layout: default
     <!-- News -->
     {% if page.announcements and page.announcements.enabled %}
       <h2>
-        <a href="{{ '/news/' | relative_url }}" style="color: inherit">news</a>
+        <a href="{{ '/news/' | relative_url }}" style="color: inherit">News</a>
       </h2>
       {% include news.liquid limit=true %}
     {% endif %}

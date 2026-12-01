@@ -67,11 +67,11 @@ related_posts: false
 One or two sentences, with [links](https://example.com) if you like.
 ```
 
-News shows at the bottom of the home page, newest five (change `limit:` in `_pages/about.md`). It is not a nav tab: the full list is at `/news/`, linked from the "news" heading. For a longer post with its own page, set `inline: false` and add a `title:` line.
+News shows at the bottom of the home page, newest five (change `limit:` in `_pages/about.md`). It is not a nav tab: the full list is at `/news/`, linked from the "News" heading. For a longer post with its own page, set `inline: false` and add a `title:` line.
 
 ## Talks and slides (`_pages/publications.md`)
 
-The two lists at the bottom of the file, "conference presentations" (posters and talks at conferences and symposia) and "talks & notes" (seminars, lecture notes), are plain Markdown. Copy a bullet into the right list, change the text and links:
+The two lists at the bottom of the file, "Conference presentations" (posters and talks at conferences and symposia) and "Talks & notes" (seminars, lecture notes), are plain Markdown. Copy a bullet into the right list, change the text and links:
 
 ```markdown
 - **Title of the talk** — Where, When
