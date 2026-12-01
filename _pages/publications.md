@@ -30,6 +30,8 @@ nav_order: 1
   <span class="links">[Poster](/assets/pdf/HAI_Poster_Jinhee_Paeng.pdf)</span>
 - **Nonlinear SVD: revealing dominant modes of neural computation** — Poster, ICME Research Symposium 2026, Stanford, May 2026 (2nd place)
   <span class="links">[Poster](/assets/pdf/icme_symposium_2026_poster.pdf)</span>
+- **Application of the renormalization group method on the Lohe sphere model** — Poster, Undergraduate Research Program poster session, SNU, Dec 2021
+  <span class="links">[Poster](/assets/pdf/RGmethod_poster.pdf)</span>
 
 </div>
 
@@ -48,8 +50,6 @@ nav_order: 1
 - **Why is it hard to predict: incompleteness theorems and the halting problem** — The Night of GLEAP, Nov 2023
 - **Quantum teleportation with quantum information theory** — Prof. Sunghoon Jung's group seminar, SNU, May 2023
   <span class="links">[Slides](/assets/pdf/QT.pdf)</span>
-- **Application of the renormalization group method on the Lohe sphere model** — Undergraduate Research Program poster session, SNU, Dec 2021
-  <span class="links">[Poster](/assets/pdf/RGmethod_poster.pdf)</span>
 - **Maximum entropy and spectrum estimation** — HYKE group seminar, SNU, Spring 2021
   <span class="links">[Link](http://hyke.snu.ac.kr/?page_id=476)</span>
 - **Explaining hallucination patterns in vision using mathematics** — GLEAP academic exchange with STEM, Nov 2020
