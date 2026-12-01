@@ -265,6 +265,25 @@ $profile-width: 17%; // photo width; at desktop width it spans from below the ti
   }
 }
 
+// Conference presentations: title and date on the first line; event, place, award and links on the second.
+.talks.conference li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  column-gap: 1.5rem;
+  align-items: baseline;
+
+  .date,
+  .venue {
+    color: var(--global-text-color-light);
+  }
+
+  .date,
+  .links {
+    justify-self: end;
+    white-space: nowrap;
+  }
+}
+
 // --- News -------------------------------------------------------------------
 .news table th {
   color: var(--global-text-color-light);

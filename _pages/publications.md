@@ -24,13 +24,20 @@ nav_order: 1
 
 ## Conference presentations
 
-<div class="talks" markdown="1">
+{% comment %}
+  One item per presentation: title and date on the first line; event, place and award (if any) on the second.
+{% endcomment %}
 
-- **Phase transitions in neural representations of spatial cognition** — Poster, Stanford HAI conference *Confronting Our AI Future*, Oct 2026
+<div class="talks conference" markdown="1">
+
+- **Phase transitions in neural representations of spatial cognition** <span class="date">Oct 2026</span>
+  <span class="venue">Stanford HAI conference *Confronting Our AI Future: Hope, Fear, and the Choices Ahead*, Stanford, CA</span>
   <span class="links">[Poster](/assets/pdf/HAI_Poster_Jinhee_Paeng.pdf)</span>
-- **Nonlinear SVD: revealing dominant modes of neural computation** — Poster, ICME Research Symposium 2026, Stanford, May 2026 (2nd place)
+- **Nonlinear SVD: revealing dominant modes of neural computation** <span class="date">May 2026</span>
+  <span class="venue">ICME Research Symposium 2026, Stanford, CA · 2nd place</span>
   <span class="links">[Poster](/assets/pdf/icme_symposium_2026_poster.pdf)</span>
-- **Application of the renormalization group method on the Lohe sphere model** — Poster, Undergraduate Research Program poster session, SNU, Dec 2021 (Top 8)
+- **Application of the renormalization group method on the Lohe sphere model** <span class="date">Dec 2021</span>
+  <span class="venue">Undergraduate Research Program poster session, Seoul National University, Seoul, Korea · Top 8</span>
   <span class="links">[Poster](/assets/pdf/RGmethod_poster.pdf)</span>
 
 </div>

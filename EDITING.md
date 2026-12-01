@@ -80,6 +80,14 @@ The two lists at the bottom of the file, "Conference presentations" (posters and
 
 The `<span class="links">…</span>` line is optional; it becomes the row of small pill buttons.
 
+Conference presentations use a two-line form (title and date, then event, place and award):
+
+```markdown
+- **Title of the poster or talk** <span class="date">May 2026</span>
+  <span class="venue">Name of the meeting, City, ST · 2nd place</span>
+  <span class="links">[Poster](/assets/pdf/my_poster.pdf)</span>
+```
+
 ## CV (`_data/cv.yml`)
 
 A YAML file; the comment at the top describes the format. Each key under `sections:` becomes a card, in the order listed. `Education`, `Experience`, `Awards`, `Skills`, `Languages` and `Interests` have dedicated layouts; any other name (`Teaching`, `Activities`, or one you invent) is a simple list of `label:` / `details:` pairs. Experience entries are sorted by date automatically; omit `end_date` for something ongoing. Dates can be `2024` or `2024-09-01`; only the year is shown.
