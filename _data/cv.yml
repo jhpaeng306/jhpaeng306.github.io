@@ -52,6 +52,9 @@ cv:
         start_date: 2015-03-01
         end_date: 2018-02-28
 
+    Summer Schools:
+      - bullet: "**Methods in Computational Neuroscience (MCN)**, [Marine Biological Laboratory](https://www.mbl.edu/education/advanced-research-training-courses/course-offerings/methods-computational-neuroscience), Woods Hole, MA, Aug 2026. Final project: *Pattern Formation on a Neural Field Model with Weak Forcing*, advised by Prof. Bard Ermentrout."
+
     Experience:
       - company: Ryu Optimization Group, Department of Mathematics, SNU
         position: Undergraduate researcher

@@ -19,7 +19,7 @@ BUILD = ROOT / "cv/build"
 PDF = ROOT / "assets/pdf/CV.pdf"
 DATE_FORMAT = "%b %Y"  # "Sep 2024"; use "%Y" for the year only
 # PDF section order (cv.yml keys, plus "Publications" from papers.bib). Sections not listed go last.
-ORDER = ["Education", "Interests", "Publications", "Awards", "Teaching", "Experience",
+ORDER = ["Education", "Summer Schools", "Interests", "Publications", "Awards", "Teaching", "Experience",
          "Activities", "Skills", "Languages"]
 LINKS = {"doi": ("DOI", "https://doi.org/"), "arxiv": ("arXiv", "https://arxiv.org/abs/"),  # papers.bib field:
          "html": ("HTML", ""), "pdf": ("PDF", ""), "code": ("Code", ""),                     # (label, URL prefix)
