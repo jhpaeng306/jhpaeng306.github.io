@@ -139,16 +139,32 @@ $profile-width: 17%; // photo width; at desktop width it spans from below the ti
   padding-left: 0;
 }
 
-// Selected papers on the home page show their abstract; no "Abs" toggle.
-.selected-papers {
+// Papers (home page and Publications page) always show their abstract, above the link buttons.
+.publications ol.bibliography li {
   a.abstract.btn {
-    display: none;
+    display: none; // no "Abs" toggle
   }
 
-  // Same selector depth as the theme's rule, plus .selected-papers, so this one wins.
-  .publications ol.bibliography li div.abstract.hidden {
+  div.abstract.hidden {
     max-height: none;
     border: none;
+  }
+
+  // The entry's text column: reorder its blocks to title, authors, venue, abstract, links.
+  div:has(> .links) {
+    display: flex;
+    flex-direction: column;
+
+    > .abstract {
+      order: 1;
+    }
+
+    > .links,
+    > .badges,
+    > .award,
+    > .bibtex {
+      order: 2;
+    }
   }
 }
 

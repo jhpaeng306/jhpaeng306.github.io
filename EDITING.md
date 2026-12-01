@@ -20,7 +20,7 @@ AI agents (Claude Code, Codex, Antigravity) also read `AGENTS.md`, which holds t
 | Publications                                  | `_bibliography/papers.bib`                                 |
 | Which papers show on the home page            | `selected = {true}` on the entry in `papers.bib`           |
 | News items (bottom of the home page)          | add a file to `_news/`                                     |
-| Talks, slides, notes                          | bottom of `_pages/publications.md`                         |
+| Conference presentations, talks, slides, notes | bottom of `_pages/publications.md`                        |
 | CV content (web page and PDF)                 | `_data/cv.yml` (papers: `_bibliography/papers.bib`)        |
 | CV PDF look (fonts, layout, spacing)          | `cv/cv.tex`                                                |
 | Slides / posters / notes files                | put the file in `assets/pdf/`, link it as `/assets/pdf/name.pdf` |
@@ -47,7 +47,7 @@ Add a BibTeX entry, exactly as you would for a paper. Standard fields (`title`, 
 | `video = {https://…}`  | "Video" button                                          |
 | `html = {https://…}`   | "HTML" button (publisher page)                          |
 | `code = {https://…}`   | "Code" button                                           |
-| `abstract = {…}`       | "Abs" button that unfolds the abstract                  |
+| `abstract = {…}`       | abstract shown under the venue, above the buttons       |
 | `bibtex_show = {true}` | "Bib" button that shows the BibTeX                      |
 
 Write authors as `Last, First and Last, First` so the site can bold your own name. Entries are grouped by year, newest first. To make the paper list link coauthors' homepages, add them to `_data/coauthors.yml` (example inside).
@@ -71,7 +71,7 @@ News shows at the bottom of the home page, newest five (change `limit:` in `_pag
 
 ## Talks and slides (`_pages/publications.md`)
 
-The list at the bottom of the file is plain Markdown. Copy a bullet, change the text and links:
+The two lists at the bottom of the file, "conference presentations" (posters and talks at conferences and symposia) and "talks & notes" (seminars, lecture notes), are plain Markdown. Copy a bullet into the right list, change the text and links:
 
 ```markdown
 - **Title of the talk** — Where, When
@@ -135,7 +135,7 @@ All the styling that makes this site different from stock al-folio lives in one 
 
 Recipe: run the Docker preview, right-click the thing you want to change in the browser → "Inspect" to see its class name and current CSS, add a rule for that class at the end of `_custom.scss`, save, and the page reloads. Because `_custom.scss` is loaded last, your rule wins over the theme's.
 
-Harder changes — moving elements around, changing what a page shows, new page types — mean overriding one of the theme's layout files (they live inside the al-folio Ruby gems, not in this repo). Three are already overridden here and can serve as examples: `assets/css/main.scss` (theme stylesheet plus `@use "custom";`), `_layouts/about.liquid` (theme home layout with News moved to the bottom, selected papers wrapped in `.selected-papers` so their abstracts show, and the photo placed right after the title) and `_layouts/cv.liquid` (theme CV layout plus `{{ content }}` so `_pages/cv.md` can add the download link and rename the first card to "Information"). For anything of that kind, ask for help; the al-folio docs are at https://github.com/alshedivat/al-folio/tree/main/docs.
+Harder changes — moving elements around, changing what a page shows, new page types — mean overriding one of the theme's layout files (they live inside the al-folio Ruby gems, not in this repo). Three are already overridden here and can serve as examples: `assets/css/main.scss` (theme stylesheet plus `@use "custom";`), `_layouts/about.liquid` (theme home layout with News moved to the bottom and the photo placed right after the title) and `_layouts/cv.liquid` (theme CV layout plus `{{ content }}` so `_pages/cv.md` can add the download link and rename the first card to "Information"). For anything of that kind, ask for help; the al-folio docs are at https://github.com/alshedivat/al-folio/tree/main/docs.
 
 ## Features that are off but available
 

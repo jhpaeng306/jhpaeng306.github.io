@@ -4,8 +4,7 @@ layout: default
 {% comment %}
   Local override of al_folio_core's about layout (gem version 1.0.15). Identical to the gem's
   version except that (1) the News block comes after Selected papers, at the bottom of the home page,
-  (2) selected papers are wrapped in <div class="selected-papers"> so _custom.scss can show their abstracts,
-  and (3) the profile photo sits right after the title, so it starts beside the subtitle.
+  and (2) the profile photo sits right after the title, so it starts beside the subtitle.
   Keep this in sync if you upgrade.
 {% endcomment %}
 <div class="post">
@@ -59,7 +58,7 @@ layout: default
       <h2>
         <a href="{{ '/publications/' | relative_url }}" style="color: inherit">selected publications</a>
       </h2>
-      <div class="selected-papers">{% include selected_papers.liquid %}</div>
+      {% include selected_papers.liquid %}
     {% endif %}
 
     <!-- News -->

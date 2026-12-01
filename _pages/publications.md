@@ -22,7 +22,7 @@ nav_order: 1
   Files live in assets/pdf/ and are linked as /assets/pdf/name.pdf
 {% endcomment %}
 
-## talks & notes
+## conference presentations
 
 <div class="talks" markdown="1">
 
@@ -30,6 +30,13 @@ nav_order: 1
   <span class="links">[Poster](/assets/pdf/HAI_Poster_Jinhee_Paeng.pdf)</span>
 - **Nonlinear SVD: revealing dominant modes of neural computation** — Poster, ICME Research Symposium 2026, Stanford, May 2026 (2nd place)
   <span class="links">[Poster](/assets/pdf/icme_symposium_2026_poster.pdf)</span>
+
+</div>
+
+## talks & notes
+
+<div class="talks" markdown="1">
+
 - **Coordinate-update algorithms and infeasibility detection** — Peer Mathematics Seminar, SNU, Fall 2023
   <span class="links">[Slides](/assets/pdf/RC_FPI_slides.pdf) [Video](https://youtu.be/XR38uybRRuA)</span>
 - **Convex optimization and first-order methods** — Peer Mathematics Seminar, SNU, Fall 2023
