@@ -30,7 +30,7 @@ nav_order: 1
   <span class="links">[Poster](/assets/pdf/HAI_Poster_Jinhee_Paeng.pdf)</span>
 - **Nonlinear SVD: revealing dominant modes of neural computation** — Poster, ICME Research Symposium 2026, Stanford, May 2026 (2nd place)
   <span class="links">[Poster](/assets/pdf/icme_symposium_2026_poster.pdf)</span>
-- **Application of the renormalization group method on the Lohe sphere model** — Poster, Undergraduate Research Program poster session, SNU, Dec 2021
+- **Application of the renormalization group method on the Lohe sphere model** — Poster, Undergraduate Research Program poster session, SNU, Dec 2021 (Top 8)
   <span class="links">[Poster](/assets/pdf/RGmethod_poster.pdf)</span>
 
 </div>
