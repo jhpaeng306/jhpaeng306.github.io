@@ -24,7 +24,7 @@ AI agents (Claude Code, Codex, Antigravity) also read `AGENTS.md`, which holds t
 | CV content (web page and PDF)                 | `_data/cv.yml` (papers: `_bibliography/papers.bib`)        |
 | CV PDF look (fonts, layout, spacing)          | `cv/cv.tex`                                                |
 | Slides / posters / notes files                | put the file in `assets/pdf/`, link it as `/assets/pdf/name.pdf` |
-| Site name, description, favicon emoji         | top of `_config.yml`                                       |
+| Site name, description, tab icon              | top of `_config.yml` (`icon:`; images in `assets/img/`)    |
 | Navigation order                              | `nav_order:` in the front matter of each file in `_pages/` |
 | Fonts, colors, spacing, rounded corners       | `_sass/_custom.scss` (see "Changing the design" below)     |
 
