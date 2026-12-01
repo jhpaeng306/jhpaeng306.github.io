@@ -100,16 +100,6 @@ The PDF is built from the same `_data/cv.yml`, so the web page and the PDF alway
 - Optional local PDF: install LaTeX with `latexmk` (e.g. MacTeX) and the Python packages in `requirements.txt`, then run `python3 bin/build_cv.py`. Without `latexmk` it only writes the `.tex` files.
 - If the deploy fails after a CV edit, open the "Build CV PDF" step log on GitHub; the LaTeX error is near the end.
 
-**Not finished yet:** `deploy.yml` does not have the "Build CV PDF" step, because workflow files must be edited by hand. Until it does, `assets/pdf/CV.pdf` stays in git: after a CV edit, run `python3 bin/build_cv.py` and commit the PDF. To finish, add this step before "Install JS deps" in `.github/workflows/deploy.yml`, add `"cv/**"` and `"bin/build_cv.py"` under `"Gemfile.lock"` in both `paths:` lists, run `git rm --cached assets/pdf/CV.pdf`, and delete this paragraph:
-
-```yaml
-      - name: Build CV PDF 📄
-        run: |
-          sudo apt-get update && sudo apt-get install -y latexmk lmodern texlive-latex-extra texlive-fonts-recommended
-          pip3 install -r requirements.txt
-          python3 bin/build_cv.py
-```
-
 ## Adding a page
 
 Create `_pages/something.md`:
