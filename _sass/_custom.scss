@@ -6,6 +6,8 @@
  * Everything else (layout, components) comes from the al-folio gems.
  ******************************************************************************/
 
+@use "variables" as v; // v.$max-content-width = max_width in _config.yml
+
 // --- Typography -------------------------------------------------------------
 // Apple-style system font stack: San Francisco on Mac/iOS, Segoe UI on Windows,
 // with Inter (loaded from Google Fonts, see `google_fonts` in _config.yml) as the
@@ -106,7 +108,13 @@ html[data-theme="dark"] {
 }
 
 // --- Home page profile ------------------------------------------------------
+$profile-width: 17%; // photo width; at desktop width it spans from below the title to the end of the first bio section
+
 .profile {
+  @media (min-width: 576px) {
+    width: $profile-width;
+  }
+
   img {
     border-radius: 14px;
     box-shadow: none !important; // no drop shadow: flat and clean
@@ -116,6 +124,31 @@ html[data-theme="dark"] {
     font-family: $site-font;
     font-size: 0.9rem;
     color: var(--global-text-color-light);
+  }
+}
+
+// Headings in the bio start below the photo, even if the bio text is short.
+.post article .clearfix h4 {
+  clear: right;
+}
+
+// Education list on the home page: no bullets, one line per entry.
+// (#education is the id kramdown gives the "#### Education" heading.)
+#education + ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+// Selected papers on the home page show their abstract; no "Abs" toggle.
+.selected-papers {
+  a.abstract.btn {
+    display: none;
+  }
+
+  // Same selector depth as the theme's rule, plus .selected-papers, so this one wins.
+  .publications ol.bibliography li div.abstract.hidden {
+    max-height: none;
+    border: none;
   }
 }
 
@@ -138,6 +171,12 @@ html[data-theme="dark"] {
     color: var(--global-text-color-light);
     font-weight: 500;
     font-size: 1rem;
+    // Year above its divider line; the first paper starts right below the line.
+    border-top: none;
+    border-bottom: 1px solid var(--global-divider-color);
+    padding-top: 0;
+    padding-bottom: 0.25rem;
+    margin-bottom: 0.75rem;
   }
 
   ol.bibliography li {
@@ -341,18 +380,19 @@ $cv-entry-padding: 0.5rem; // above and below each entry
 }
 
 $toc-width: 150px; // width of the margin column
-$toc-min-viewport: 1080px; // below this the TOC is hidden (content would have to shrink)
+$toc-min-viewport: v.$max-content-width + $toc-width + 30px; // below this the TOC is hidden (content would have to shrink)
+$toc-symmetric-viewport: v.$max-content-width + 2 * $toc-width + 60px; // from here the content is centered
 
 // Between $toc-min-viewport and the fully-symmetric width, the page content is nudged a bit
 // to the left so the TOC still fits in the right margin.
-@media (min-width: 1080px) and (max-width: 1259.98px) {
+@media (min-width: $toc-min-viewport) and (max-width: $toc-symmetric-viewport - 0.02px) {
   .container:has(#toc-sidebar) {
-    margin-left: calc((100vw - 900px - #{$toc-width}) / 2);
+    margin-left: calc((100vw - #{v.$max-content-width} - #{$toc-width}) / 2);
     margin-right: 0;
   }
 }
 
-@media (min-width: 1080px) {
+@media (min-width: $toc-min-viewport) {
   .container:has(#toc-sidebar) > .row > .col-sm-3 {
     display: block;
     position: absolute;

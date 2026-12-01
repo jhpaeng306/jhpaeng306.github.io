@@ -8,6 +8,7 @@
 %   selected    = {true}          also show on the home page ("selected publications")
 %   bibtex_show = {true}          adds a "BIB" button that reveals the BibTeX
 %   arxiv       = {2305.12211}    adds an "arXiv" button
+%   doi         = {10.1016/...}   adds a "DOI" button
 %   pdf         = {file.pdf}      adds a "PDF" button; file lives in assets/pdf/
 %   slides      = {file.pdf}      adds a "Slides" button; file lives in assets/pdf/
 %   poster      = {file.pdf}      adds a "Poster" button; file lives in assets/pdf/
@@ -18,30 +19,32 @@
 % Entries are grouped by year, newest first.
 % ---------------------------------------------------------------------------
 
-@article{paeng2023coordinate,
+@unpublished{el2026physics,
+  abbr        = {Preprint},
+  bibtex_show = {true},
+  selected    = {true},
+  title       = {Physics of Agents: Statistical Mechanics Predicts Collective Behavior of AI Agents},
+  author      = {El, Batu and Paeng, Jinhee and Dinc, Fatih and Su, Shiye and Erdogan, Mete and Pappu, Aneesh and Ye, Haotian and Zhao, Wanjia and Ganguli, Surya and Zou, James},
+  year        = {2026},
+  note        = {Preprint},
+  arxiv       = {2608.16578},
+  abstract    = {We study over 10,000 communities of language-model agents that exchange messages and update their opinions on objective (math) and subjective (political) questions. A statistical-mechanics model, in which agents reduce social pressure, predicts their individual opinion trajectories; its fitted parameters place the communities below a critical social temperature.}
+}
+
+@article{paeng2025coordinate,
   abbr        = {JMAA},
   bibtex_show = {true},
   selected    = {true},
   title       = {Coordinate-Update Algorithms can Efficiently Detect Infeasible Optimization Problems},
   author      = {Paeng, Jinhee and Park, Jisun and Ryu, Ernest K.},
   journal     = {Journal of Mathematical Analysis and Applications},
-  year        = {2023},
-  note        = {Preprint, under minor revision},
+  volume      = {543},
+  number      = {2},
+  pages       = {128925},
+  year        = {2025},
+  doi         = {10.1016/j.jmaa.2024.128925},
   arxiv       = {2305.12211},
   slides      = {RC_FPI_slides.pdf},
   video       = {https://youtu.be/XR38uybRRuA},
   abstract    = {Analysis of the asymptotic behavior of randomized coordinate fixed-point iterations (RC-FPI) without any fixed points. We prove almost sure convergence of the normalized iterates to the negative infimal displacement vector and establish an asymptotic upper bound on the variance, which yields an infeasibility detection method for randomized FPI-type algorithms.}
-}
-
-@unpublished{paeng2021renormalization,
-  abbr        = {Preprint},
-  bibtex_show = {true},
-  selected    = {true},
-  title       = {Applications of Renormalization Group Method for Generalized Kuramoto Type Models},
-  author      = {Paeng, Jinhee and Myoung, Kibeom and Lee, Seungmok and Ha, Seung Yeal and Yoon, Jaeyoung},
-  year        = {2021},
-  note        = {Preprint},
-  pdf         = {RGmethod.pdf},
-  poster      = {RGmethod_poster.pdf},
-  abstract    = {We apply the renormalization group method to the Lohe sphere model to prove that the completely synchronized state among particles with identical natural frequencies forms a stable state.}
 }

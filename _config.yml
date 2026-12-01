@@ -102,7 +102,7 @@ posts_in_search: false
 bib_search: false
 
 # Dimensions
-max_width: 900px
+max_width: 1080px
 
 # -----------------------------------------------------------------------------
 # Open Graph & Schema.org
@@ -219,8 +219,11 @@ kramdown:
 # Includes & excludes
 include: ["_pages"]
 exclude:
+  - AGENTS.md
+  - CLAUDE.md
   - al-folio-upgrade-report.md
   - bin/
+  - cv/
   - docker-compose.yml
   - EDITING.md
   - Gemfile

@@ -18,8 +18,8 @@
 
 cv:
   name: Jinhee Paeng
-  label: Ph.D. student, Computational & Mathematical Engineering (ICME), Stanford University
-  email: jhpaeng306@gmail.com
+  label: Ph.D. candidate, Computational & Mathematical Engineering (ICME), Stanford University
+  email: jhpaeng@stanford.edu
   location: Stanford, CA
 
   sections:
@@ -32,6 +32,7 @@ cv:
         start_date: 2024-09-01
         # no end_date -> shown as "Present"
         highlights:
+          - "Passed the qualifying exam and advanced to candidacy: May 2025."
           - Expected 2030.
 
       - institution: Seoul National University
@@ -109,6 +110,18 @@ cv:
         details: "Talk-Talk Science Mentoring, GLEAP (2019–2021); Natural Science Camp, GLEAP (Summer 2019); Education Outreach for Free Semester Classes, Korean Ministry of Education (Fall 2018); Science Outreach Volunteers, SNU College of Natural Sciences (Summer 2018)."
 
     Awards:
+      - title: Stanford HAI Data Science Scholar
+        date: "2026"
+        awarder: Stanford Institute for Human-Centered Artificial Intelligence (HAI)
+        url: https://hai.stanford.edu/people/jinhee-paeng
+        summary: Two-year fellowship for Ph.D. students; 2026 cohort.
+
+      - title: "ICME Research Symposium 2026 Poster Session: 2nd Place"
+        date: "2026"
+        awarder: Stanford ICME
+        url: /assets/pdf/icme_symposium_2026_poster.pdf
+        summary: 'For the poster "Nonlinear SVD: Revealing Dominant Modes of Neural Computation."'
+
       - title: The National Presidential Science Scholarship
         date: "2018"
         awarder: Korea Student Aid Foundation

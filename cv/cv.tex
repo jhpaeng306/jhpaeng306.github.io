@@ -1,0 +1,67 @@
+% CV layout. Edit this file to change the look.
+% Content comes from _data/cv.yml and _bibliography/papers.bib:
+% bin/build_cv.py writes build/header.tex and build/body.tex, which only call the macros below.
+\documentclass[10pt]{article}
+
+\usepackage[letterpaper, margin=0.75in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath, amssymb}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{etoolbox}
+\usepackage{fancyhdr}
+\usepackage{hyperref}
+
+\definecolor{accent}{HTML}{1F4E9C}
+\definecolor{muted}{gray}{0.4}
+
+\input{build/header} % \cvname, \cvlabel, \cvemail, \cvlocation, \cvsite
+\hypersetup{colorlinks, urlcolor=accent, linkcolor=accent, pdftitle={\cvname: CV}, pdfauthor={\cvname}}
+
+\setlength{\parindent}{0pt}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[L]{\footnotesize\color{muted}\cvname: CV}
+\fancyfoot[C]{\footnotesize\color{muted}\thepage}
+\fancyfoot[R]{\footnotesize\color{muted}Last updated \today}
+
+\titleformat{\section}{\large\scshape\raggedright}{}{0pt}{}[\vspace{-0.6ex}\titlerule]
+\titlespacing*{\section}{0pt}{2.2ex}{1ex}
+\setlist[itemize]{nosep, leftmargin=1.4em, label={\color{muted}\textbullet}}
+
+% ---- Macros used by build/body.tex -------------------------------------------
+\newcommand{\cvsection}[1]{\section*{#1}}
+% End the line with #1 flush right; #1 moves to the next line if there is no room (TeXbook, ch. 14).
+\newcommand{\cvright}[1]{\unskip\nobreak\hfil\penalty50\hskip1em\hbox{}\nobreak\hfill #1{\parfillskip=0pt\par}}
+% \cventry{title}{location}{subtitle}{dates}
+\newcommand{\cventry}[4]{\par\addvspace{0.8ex}%
+  \textbf{#1}\cvright{#2}%
+  \ifboolexpr{test {\ifblank{#3}} and test {\ifblank{#4}}}{}{\textit{#3}\cvright{\textit{#4}}}}
+% \cvaward{title}{awarder}{date}
+\newcommand{\cvaward}[3]{\par\addvspace{0.5ex}\textbf{#1}\ifblank{#2}{}{, #2}\cvright{#3}}
+% \cvitem{label}{text}
+\newcommand{\cvitem}[2]{\par\addvspace{0.5ex}\ifblank{#1}{}{\textbf{#1}: }#2\par}
+\newenvironment{cvhighlights}{\begin{itemize}}{\end{itemize}}
+% \cvpaper{authors}{title}{venue}{year}{note}{links}
+\newcommand{\cvpaper}[6]{\item #1. \textit{#2}.\ifblank{#3}{}{ #3,} #4.\ifblank{#5}{}{ #5.}\ifblank{#6}{}{ #6}}
+\newenvironment{cvpapers}{\begin{enumerate}[label={[\arabic*]}, leftmargin=2.2em, itemsep=0.6ex]}{\end{enumerate}}
+\newcommand{\cvlink}[2]{\href{#1}{[#2]}}
+\newcommand{\me}[1]{\textbf{#1}}
+
+\begin{document}
+
+\begin{center}
+  {\LARGE\bfseries \cvname}\par\vspace{0.6ex}
+  \cvlabel\par\vspace{0.3ex}
+  \href{mailto:\cvemail}{\cvemail} \textperiodcentered{}
+  \href{https://\cvsite}{\cvsite} \textperiodcentered{}
+  \cvlocation
+\end{center}
+
+\input{build/body}
+
+\end{document}

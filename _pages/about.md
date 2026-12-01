@@ -8,9 +8,6 @@ profile:
   align: right
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
-  more_info: >
-    <p>Stanford, CA</p>
-    <p>jhpaeng306 [at] gmail.com</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}" in _bibliography/papers.bib
 social: true # includes social icons at the bottom of the page (edit _data/socials.yml)
@@ -18,7 +15,7 @@ social: true # includes social icons at the bottom of the page (edit _data/socia
 announcements:
   enabled: true # shows the latest items from the `_news/` folder
   scrollable: true # adds a scroll bar if there are more than 3 items
-  limit: 5 # how many to show here (the News page shows all)
+  limit: 5 # how many to show here; the "news" heading links to /news/, which shows all
 
 latest_posts:
   enabled: false # blog is disabled

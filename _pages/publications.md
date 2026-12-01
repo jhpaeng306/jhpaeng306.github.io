@@ -23,6 +23,10 @@ nav_order: 1
 
 <div class="talks" markdown="1">
 
+- **Phase transitions in neural representations of spatial cognition** — Poster, Stanford HAI conference *Confronting Our AI Future*, Oct 2026
+  <span class="links">[Poster](/assets/pdf/HAI_Poster_Jinhee_Paeng.pdf)</span>
+- **Nonlinear SVD: revealing dominant modes of neural computation** — Poster, ICME Research Symposium 2026, Stanford, May 2026 (2nd place)
+  <span class="links">[Poster](/assets/pdf/icme_symposium_2026_poster.pdf)</span>
 - **Coordinate-update algorithms and infeasibility detection** — Peer Mathematics Seminar, SNU, Fall 2023
   <span class="links">[Slides](/assets/pdf/RC_FPI_slides.pdf) [Video](https://youtu.be/XR38uybRRuA)</span>
 - **Convex optimization and first-order methods** — Peer Mathematics Seminar, SNU, Fall 2023
