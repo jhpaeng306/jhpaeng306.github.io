@@ -6,12 +6,11 @@ nav: true
 nav_order: 3
 cv_pdf: /assets/pdf/CV.pdf # the PDF icon next to the title links here; you can also use an external link
 cv_format: rendercv # the CV content lives in _data/cv.yml
-description: The sections below are generated from <code>_data/cv.yml</code>.
 toc:
   sidebar: right # shown in the right margin on wide screens, hidden otherwise (see _sass/_custom.scss)
 ---
 
-<!-- Small page extras. The CV itself is generated from _data/cv.yml (see _layouts/cv.liquid). -->
+{% comment %} Small page extras. The CV itself is generated from _data/cv.yml (see _layouts/cv.liquid). {% endcomment %}
 
 <script>
   // Rename the first card's heading (the plugin hard-codes "Contact Information").
