@@ -71,7 +71,7 @@ News shows at the bottom of the home page, newest five (change `limit:` in `_pag
 
 ## Talks and slides (`_pages/publications.md`)
 
-The two lists at the bottom of the file, "Conference presentations" (posters and talks at conferences and symposia) and "Talks & notes" (seminars, lecture notes), are plain Markdown. Copy a bullet into the right list, change the text and links:
+The two lists at the bottom of the file, "Conference presentations" (posters and talks at conferences and symposia) and "Notes" (seminar talks, slides, lecture notes), are plain Markdown. Copy a bullet into the right list, change the text and links:
 
 ```markdown
 - **Title of the talk** — Where, When
