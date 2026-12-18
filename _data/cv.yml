@@ -5,7 +5,8 @@
 #   - "Contact Information" comes from name / label / email / location.
 #   - Every key under `sections:` becomes a card with that title, in the order listed here,
 #     except that `Experience` and `Volunteer` are merged into one "Experience" card and
-#     sorted by date automatically.
+#     sorted by date automatically. The plugin always puts that card first; a script in
+#     _pages/cv.md moves Education above it on the web page.
 #   - Section titles that get special formatting: Education, Experience, Volunteer, Awards,
 #     Publications, Skills, Languages, Interests, Certificates, Projects, References.
 #   - Any OTHER title (e.g. "Teaching", "Activities") is a generic list: each entry is either
@@ -67,15 +68,6 @@ cv:
           - Proved almost sure convergence of the normalized iterate using the Robbins–Siegmund quasi-martingale theorem.
           - Discovered a tight upper bound on the limit supremum of the variance of the normalized iterate.
           - Developed an infeasibility detection method for randomized FPI-type algorithms and extended the result to general M-norms (e.g. decentralized optimization solvers).
-
-      - company: SNU Quantum Research Team, Department of Physics, SNU
-        position: Student researcher
-        location: Seoul, Korea
-        start_date: 2022-09-01
-        end_date: 2023-05-31
-        summary: "Advisor: Prof. Sunghoon Jung"
-        highlights:
-          - Quantum teleportation with quantum information theory. Described a necessary condition of generalized quantum teleportation in the language of quantum entropy; reviewed prior work on fidelity estimation and teleportation with non-maximally entangled qubits.
 
       - company: HYKE Research Group, Department of Mathematics, SNU
         position: Undergraduate researcher

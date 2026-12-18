@@ -19,6 +19,25 @@ toc:
     if (h.textContent.trim() === "Contact Information") h.textContent = "Information";
   });
 
+  // Put Education above Experience (the plugin always renders Experience first).
+  // Each card has an <a class="anchor"> just before it; move that along with the card.
+  (function () {
+    var cards = {};
+    document.querySelectorAll(".cv .card").forEach(function (c) {
+      var t = c.querySelector(".card-title");
+      if (t) cards[t.textContent.trim()] = c;
+    });
+    var edu = cards["Education"],
+      exp = cards["Experience"];
+    if (!edu || !exp) return;
+    var isAnchor = function (el) {
+      return el && el.classList.contains("anchor");
+    };
+    var target = isAnchor(exp.previousElementSibling) ? exp.previousElementSibling : exp;
+    if (isAnchor(edu.previousElementSibling)) target.before(edu.previousElementSibling);
+    target.before(edu);
+  })();
+
   // Put a "Download CV" link at the top of the table of contents.
   document.addEventListener("DOMContentLoaded", function () {
     var toc = document.getElementById("toc-sidebar");
